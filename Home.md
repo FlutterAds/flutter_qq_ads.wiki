@@ -1,4 +1,4 @@
-感谢几年以来的关注和支持，经过百万项目实践，现推出了大家期待已久的 **【🚀 [GroMore  Pro 版](http://flutterads.top/)】**
+🎉 感谢几年以来的关注和支持，经过百万日活项目实践，现推出了大家期待已久的 **【🚀 [GroMore  Pro 版](http://flutterads.top/)】**
 
 # 接入文档【持续更新】
 
@@ -220,6 +220,7 @@ bool result = await FlutterQqAds.requestIDFA;
 <key>NSUserTrackingUsageDescription</key>
 <string>为了向您提供更优质、安全的个性化服务及内容，需要您允许使用相关权限</string>
 ```
+
 ## 📌 广告系列插件（FlutterAds）
 |插件|描述|
 |-|-|
